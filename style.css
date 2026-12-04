@@ -44,6 +44,10 @@ nav .links a:hover { text-decoration: underline; }
 a.btn { transition: transform .12s ease, box-shadow .12s ease; }
 a.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 0 var(--green-dark); }
 a.btn:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--green-dark); }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-apple { background: #1b1230; box-shadow: 0 6px 0 #000; }
+a.btn-apple:hover { box-shadow: 0 8px 0 #000; }
+a.btn-apple:active { box-shadow: 0 2px 0 #000; }
 .badge-note { display: block; margin-top: 12px; font-size: .95rem; opacity: .95; }
 
 section { padding: 56px 0; }
